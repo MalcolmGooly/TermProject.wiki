@@ -1,1 +1,1 @@
-Welcome to the TermProject wiki!
+Welcome to the TermProject blog!
