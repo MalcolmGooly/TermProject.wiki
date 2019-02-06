@@ -14,4 +14,4 @@ The biggest challenge was coming up with a new idea that made sense. It was espe
 
 ## Successes
 
-We decided that kids from computers or mobile devices will be able to access an app or website where the different things the VR user interacts with be heard on audio, and the kid will have to pick what it is and spell it. 
+We decided that kids from computers or mobile devices will be able to access an app or website where the different things the VR user interacts with will be heard on audio (they will hear "barn" when VR user reaches the barn), and the kid will have to pick what it is from a group of pictures and then spell it. 
